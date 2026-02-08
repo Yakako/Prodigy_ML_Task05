@@ -2,7 +2,7 @@
 ---
 
 # 🍽️ Task-05: Food Recognition & Calorie Estimation
-Comillas Negras
+
 # 📌 Project Overview
 This project focuses on developing a deep learning model that can recognize food items from images and estimate their calorie content.
 The goal is to help users track dietary intake and make informed food choices using computer vision and machine learning techniques.
